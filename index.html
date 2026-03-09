@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SkyFetch Weather Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>SkyFetch Weather Dashboard</h1>
+
+<div class="search-box">
+<input type="text" id="cityInput" placeholder="Enter city name">
+<button id="searchBtn">Search</button>
+</div>
+
+<p id="errorMsg"></p>
+<p id="loading">Loading...</p>
+
+<div id="weatherCard" class="weather-card">
+<h2 id="cityName"></h2>
+<p id="temperature"></p>
+<p id="description"></p>
+<p id="humidity"></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
